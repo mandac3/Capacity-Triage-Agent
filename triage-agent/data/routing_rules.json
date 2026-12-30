@@ -1,0 +1,24 @@
+{
+  "Compute Stockouts": {
+    "Old Gen VM Family": {
+      "keywords": ["K1", "M1", "M1D"],
+      "severity": "P2",
+      "owner": "Core Compute Capacity TPM (Legacy Pools)",
+      "reason": "Matched deterministic Old Gen VM family keyword."
+    },
+    "New Gen VM Family": {
+      "keywords": ["M3", "K3", "V3"],
+      "severity": "P1",
+      "owner": "Next-Gen Compute Capacity TPM",
+      "reason": "Matched deterministic New Gen VM family keyword."
+    }
+  },
+  "Flex Stockout": {
+    "Critical Data & Monitoring Services": {
+      "keywords": ["PulseMetrics", "VaultDB", "GridStore"],
+      "severity": "P1",
+      "owner": "Flex Capacity Operations TPM",
+      "reason": "Matched deterministic Flex stockout service keyword."
+    }
+  }
+}

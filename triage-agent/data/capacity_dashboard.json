@@ -1,0 +1,16 @@
+{
+  "last_updated": "2026-12-30T10:00:00Z",
+  "compute_pools": [
+    { "vm_family": "K1", "generation": "Old Gen", "region": "us-east", "current_utilization_pct": 94, "status": "Critical", "available_nodes": 12 },
+    { "vm_family": "M1", "generation": "Old Gen", "region": "us-east", "current_utilization_pct": 78, "status": "Healthy", "available_nodes": 65 },
+    { "vm_family": "M1D", "generation": "Old Gen", "region": "eu-west", "current_utilization_pct": 89, "status": "Warning", "available_nodes": 22 },
+    { "vm_family": "M3", "generation": "New Gen", "region": "us-east", "current_utilization_pct": 97, "status": "Stockout Risk", "available_nodes": 4 },
+    { "vm_family": "K3", "generation": "New Gen", "region": "us-west", "current_utilization_pct": 64, "status": "Healthy", "available_nodes": 110 },
+    { "vm_family": "V3", "generation": "New Gen", "region": "ap-south", "current_utilization_pct": 91, "status": "Warning", "available_nodes": 18 }
+  ],
+  "flex_services": [
+    { "service": "PulseMetrics", "region": "us-east", "current_utilization_pct": 93, "status": "Critical" },
+    { "service": "VaultDB", "region": "eu-west", "current_utilization_pct": 82, "status": "Warning" },
+    { "service": "GridStore", "region": "us-west", "current_utilization_pct": 58, "status": "Healthy" }
+  ]
+}

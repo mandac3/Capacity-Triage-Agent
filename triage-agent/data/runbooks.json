@@ -1,0 +1,23 @@
+[
+  {
+    "id": "RB-COMP-001",
+    "category": "Compute Stockouts - General",
+    "keywords": ["compute", "stockout", "latency", "timeout", "nodes", "SLA"],
+    "policy": "For P1 compute incidents, initial engineering acknowledgment SLA is 15 minutes. Temporary capacity expansions estimated above $1,000/month require FinOps sign-off before provisioning.",
+    "escalation": "Escalate to On-Call SRE Lead for P1 outages; Regional Compute Capacity TPM for regional pool exhaustion."
+  },
+  {
+    "id": "RB-COMP-002",
+    "category": "Compute Stockouts - Old Gen Fallback",
+    "keywords": ["compute", "stockout", "old gen", "K1", "M1", "M1D", "fallback", "new gen"],
+    "policy": "When an Old Gen VM family (K1, M1, M1D) hits stockout or critical utilization (>= 90%), check utilization for New Gen VM families (M3, K3, V3). If any New Gen VM family is below 90% utilization, recommend spinning up or shifting workload nodes to that New Gen family.",
+    "escalation": "If all New Gen VM families are also >= 90%, escalate to Regional Compute Capacity TPM (P1) and pause non-critical provisioning."
+  },
+  {
+    "id": "RB-FLEX-001",
+    "category": "Flex Stockout",
+    "keywords": ["flex", "PulseMetrics", "VaultDB", "GridStore", "quota"],
+    "policy": "Verify current service utilization via check_capacity(). If utilization >= 90%, throttle non-critical batch jobs and review burst quota.",
+    "escalation": "Escalate to Flex Capacity Operations TPM (P1)."
+  }
+]
